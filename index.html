@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toy Blocks Sorting Game</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Manifest for PWA capability (optional, can be expanded later) -->
+  <link rel="manifest" href="manifest.json">
+
+    <!-- iOS specific meta tags to enable installation as a web app -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Toy Blocks">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <!-- Icon used when adding to home screen on iOS -->
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-192.png">
+</head>
+<body>
+  <header>
+    <h1>Toy Blocks Sorting</h1>
+  </header>
+  <main>
+    <div id="game-container"></div>
+    <div id="controls">
+      <button id="new-game">New Game</button>
+    </div>
+    <p id="message"></p>
+  </main>
+  <script src="game.js"></script>
+
+    <!-- Register service worker for offline caching -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js').catch(function (err) {
+            console.error('Service worker registration failed:', err);
+          });
+        });
+      }
+    </script>
+</body>
+</html>

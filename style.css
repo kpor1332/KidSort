@@ -1,0 +1,116 @@
+/* Basic resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+header h1 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  text-align: center;
+  color: #374785;
+}
+
+main {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Game container styles */
+#game-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  min-height: 300px;
+}
+
+.rod {
+  position: relative;
+  width: 60px;
+  height: 200px;
+  border: 3px solid #a3a8ba;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 5px;
+  cursor: pointer;
+  background-color: #e8eaf2;
+  transition: background-color 0.2s ease;
+}
+
+.rod.selected {
+  background-color: #d0e4fb;
+  border-color: #5890d3;
+}
+
+.block {
+  width: 50px;
+  height: 30px;
+  margin: 2px 0;
+  border-radius: 4px;
+  border: 2px solid #444;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.8rem;
+  user-select: none;
+}
+
+/* Block colors resembling toy blocks */
+.block.red    { background: #e74c3c; border-color: #c0392b; }
+.block.green  { background: #27ae60; border-color: #1e8449; }
+.block.blue   { background: #3498db; border-color: #2c7fb8; }
+.block.yellow { background: #f1c40f; border-color: #d4ac0d; color: #333; }
+.block.purple { background: #9b59b6; border-color: #7d3c98; }
+.block.orange { background: #e67e22; border-color: #cf711d; }
+.block.teal   { background: #1abc9c; border-color: #148f77; }
+.block.brown  { background: #935116; border-color: #6e3c10; }
+
+/* Controls */
+#controls {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+#new-game {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #374785;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#new-game:hover {
+  background-color: #2c3e66;
+}
+
+#message {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  color: #27ae60;
+}
